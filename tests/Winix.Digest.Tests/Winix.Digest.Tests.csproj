@@ -9,7 +9,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.*" />
     <PackageReference Include="xunit" Version="2.*" />
-    <PackageReference Include="xunit.runner.visualstudio" Version="3.*" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.*" />
     <!-- Xunit.SkippableFact replaces silent early-return in capability-gated tests
          with a proper 'Skipped' status. The SHA-3 tests in HashFactoryTests previously
          used `if (!IsSupported) return;`, which let a typo'd expected vector silently
